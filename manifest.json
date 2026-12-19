@@ -1,6 +1,13 @@
-
 {
-  "version": "0.1.0",
-  "build": "1",
-  "files": []
+  "version": "0.1.1",
+  "build": "2",
+  "files": [
+    {
+      "path": "test/hello.txt",
+      "size": 68,
+      "sha256": "FA9DB132CE01F7E7E30DD4E31FCA88E6729951F519924D8DBEC52F110D25B95E",
+      "downloadUrl": "https://raw.githubusercontent.com/sanya25728-droid/KCLauncher-Updates/main/test/hello.txt",
+      "version": "1"
+    }
+  ]
 }
